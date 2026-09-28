@@ -1,0 +1,27 @@
+# 자격증명
+.env
+.env.*
+!.env.example
+*appkey*
+*apikey*
+*_secret*
+keys/
+
+# 캐시·중간산출물
+__pycache__/
+*.pyc
+*.parquet
+*.pkl
+*.npz
+kis_cache/
+signal_cache/
+.cache/
+*.log
+
+# 팀 계좌·운용자료 (공개 금지)
+agent_outputs/
+actual_holdings*.json
+거래내역*
+운용보고서*
+*.docx
+*.xlsx

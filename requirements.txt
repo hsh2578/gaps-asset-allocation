@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+cvxpy
+scikit-learn
+yfinance
+pykrx
+openpyxl
+requests
+python-dotenv
